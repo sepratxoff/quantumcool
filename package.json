@@ -1,0 +1,12 @@
+{
+  "name": "mission-quantum-willow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive bilingual (English/Espa\u00f1ol) elementary STEM website exploring Google's 105-qubit Willow quantum processor \u2014 Owned by DBB Capital Ventures LLC.",
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "python3 -m http.server 8080"
+  },
+  "author": "DBB Capital Ventures LLC",
+  "license": "UNLICENSED"
+}
